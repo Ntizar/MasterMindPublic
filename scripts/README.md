@@ -8,7 +8,9 @@ Scripts independientes: cada uno hace una cosa y se puede ejecutar suelto. Todos
 |---|---|
 | `indexar-skills.py` | Indexa todos los `SKILL.md` en ChromaDB (descripción + metadatos: hash, nombre, ruta). |
 | `consultar-skills.py` | Búsqueda por significado. Devuelve los skills más relevantes con su score de similitud. |
-| `router-jev.py` | Router en dos etapas: recupera del índice y decide si la tarea se resuelve directa o requiere delegación. |
+
+> El antiguo `router-jev.py` está en [`legacy/`](../legacy/README.md): nunca salió del andamio (no
+> consultaba el índice) y el motor actual delega de verdad.
 
 ## Sincronización y salud
 

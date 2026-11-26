@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>MasterMind — cómo funciona, cómo se usa desde el móvil y qué seguridad tiene</title>
-<meta name="description" content="Guía del sistema MasterMind: un orquestador que vive en un servidor 24/7, especialistas por dominio que se buscan por significado, el móvil como única puerta de entrada y las defensas que lo protegen.">
+<meta name="description" content="Guía del sistema MasterMind: un agente que vive en un servidor 24/7, especialistas por dominio que se buscan por significado, el móvil como mando y las defensas que lo protegen.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v8.4.2/tokens.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v8.4.2/packs/p1-layout.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ntizar/Aurora@v8.4.2/packs/p2-navigation.css">
@@ -62,7 +62,7 @@
     <div class="mm-hero__grid">
       <div class="nz-stack nz-stack--lg">
         <p class="nz-eyebrow">Guía del sistema · <span class="nz-badge nz-badge--accent">Datos de hoy</span></p>
-        <h1 class="nz-display" id="titulo">Un orquestador <span class="nz-h1--brand">siempre encendido</span>. El móvil, la puerta.</h1>
+        <h1 class="nz-display" id="titulo">Un agente <span class="nz-h1--brand">siempre encendido</span>. El móvil, el mando.</h1>
         <p class="nz-lead mm-lead">MasterMind no vive en un portátil: vive en un servidor que no se apaga. Tú escribes una orden desde el móvil; el sistema busca el conocimiento adecuado, decide cuánto trabajo hace falta, lo ejecuta, lo verifica y aprende algo para la próxima vez. Aquí está entero: cómo funciona, cómo se usa desde el móvil y qué lo protege.</p>
         <div class="nz-cluster">
           <a class="nz-btn nz-btn--primary nz-btn--lg" href="#como-funciona">Cómo funciona</a>
@@ -97,9 +97,9 @@
     <p class="nz-lead mm-lead">Un turno real del sistema, sin cajas negras. Los pasos 2 y 6 son los que lo separan de un chat corriente.</p>
 
     <ol class="nz-list nz-list--numeric">
-      <li class="nz-list__item"><span><strong>Pides algo.</strong> Por Telegram o por el panel. Una frase basta: el sistema pregunta sólo si la respuesta cambia el alcance, el coste o el riesgo.</span></li>
-      <li class="nz-list__item"><span><strong>Busca el conocimiento por significado.</strong> Los skills están indexados en una base vectorial: la orden se convierte en consulta y devuelven los especialistas del dominio, no los que más se parecen de nombre. Se cargan todos los relevantes, sin tope.</span></li>
-      <li class="nz-list__item"><span><strong>Clasifica el trabajo.</strong> Nivel 1 directo, 2 con una delegación, 3 en paralelo con varios subagentes, 4 orquestación de proyecto completo. La regla es hacer lo mínimo que resuelve el problema, no lo máximo que luciría.</span></li>
+      <li class="nz-list__item"><span><strong>Pides algo.</strong> Por Conduit en el móvil o por el panel. Una frase basta: el sistema pregunta sólo si la respuesta cambia el alcance, el coste o el riesgo.</span></li>
+      <li class="nz-list__item"><span><strong>Busca el conocimiento por significado.</strong> Las skills están indexadas en una base vectorial: la orden se convierte en consulta y devuelven los especialistas del dominio, no los que más se parecen de nombre. Se carga el skill relevante y nada más: la guardia viaja siempre, el catálogo se consulta.</span></li>
+      <li class="nz-list__item"><span><strong>Clasifica el trabajo.</strong> Uno a tres pasos los hace él; tres pasos repetidos se vuelven un script; más de ocho llamadas o dos frentes independientes se delegan <em>antes</em> de empezar. La regla es hacer lo mínimo que resuelve el problema, no lo máximo que luciría.</span></li>
       <li class="nz-list__item"><span><strong>Ejecuta.</strong> Terminal, navegador, ficheros, visión, TTS, Git. Si la tarea se divide, se reparte entre subagentes con contextos aislados para que no se pisen.</span></li>
       <li class="nz-list__item"><span><strong>Verifica contra la realidad.</strong> No vale «debería funcionar»: se ejecuta el test, se mira la URL, se lee la salida del comando.</span></li>
       <li class="nz-list__item"><span><strong>Deja recibo y aprende.</strong> Cada entrega cierra con su prueba (SHA del commit, test que pasó, fichero o URL viva). Y lo aprendido va a memoria, a una nota fechada o a un skill nuevo, con commit.</span></li>
@@ -114,7 +114,7 @@
     <div class="nz-dash-grid nz-dash-grid--2">
       <article class="nz-article nz-article--bordered">
         <span class="nz-icon-tile nz-icon-tile--outline" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M4 6h16M4 12h10M4 18h7"/></svg></span>
-        <h4 class="nz-h5">El orquestador</h4>
+        <h4 class="nz-h5">El agente</h4>
         <p>Clasifica, busca, delega e integra. No ejecuta lo que un especialista hace mejor. Corre sobre Hermes Agent, con proveedor de modelos externo y configuración declarativa: el modelo vigente no está escrito en la documentación, se lee de la configuración.</p>
       </article>
       <article class="nz-article nz-article--bordered">
@@ -130,34 +130,34 @@
       <article class="nz-article nz-article--bordered">
         <span class="nz-icon-tile nz-icon-tile--outline" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg></span>
         <h4 class="nz-h5">El ciclo autónomo</h4>
-        <p>Cron propio: tareas programadas que corren solas cuando nadie mira —salud del sistema, digest de lo hablado, copias de seguridad, publicación de estado, exploración de repositorios— y avisan por Telegram sólo si algo va mal.</p>
+        <p>Cron propio: tareas programadas que corren solas cuando nadie mira —salud del sistema, digest de lo hablado, copias de seguridad, publicación de estado, exploración de repositorios— y avisan por push sólo si algo va mal.</p>
       </article>
     </div>
 
-    <h3 class="nz-h4">Los cuatro niveles de ejecución</h3>
+    <h3 class="nz-h4">Cuánto músculo poner en cada tarea</h3>
     <div class="nz-table-wrap nz-table-wrap--apilable">
       <table class="nz-table nz-table--apilable">
-        <caption class="nz-table__caption">Cuánto músculo se pone en cada tarea</caption>
+        <caption class="nz-table__caption">La regla es el coste, no la ceremonia</caption>
         <thead>
-          <tr><th scope="col">Nivel</th><th scope="col">Herramientas</th><th scope="col">Patrón</th><th scope="col">Ejemplo</th></tr>
+          <tr><th scope="col">Situación</th><th scope="col">Llamadas</th><th scope="col">Qué hace</th><th scope="col">Ejemplo</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">1 · Directo</th>
-            <td data-etiqueta="Herramientas" class="nz-table__num">1-3</td>
-            <td data-etiqueta="Patrón">El orquestador solo</td>
+          <tr><th scope="row">Directo</th>
+            <td data-etiqueta="Llamadas" class="nz-table__num">1-3</td>
+            <td data-etiqueta="Qué hace">Lo resuelve él</td>
             <td data-etiqueta="Ejemplo">Buscar, leer, commitear</td></tr>
-          <tr><th scope="row">2 · Simple</th>
-            <td data-etiqueta="Herramientas" class="nz-table__num">4-8</td>
-            <td data-etiqueta="Patrón">Una delegación</td>
-            <td data-etiqueta="Ejemplo">Reescribir un módulo</td></tr>
-          <tr><th scope="row">3 · Paralelo</th>
-            <td data-etiqueta="Herramientas" class="nz-table__num">8+</td>
-            <td data-etiqueta="Patrón">2-3 subagentes a la vez</td>
+          <tr><th scope="row">Mecánico repetido</th>
+            <td data-etiqueta="Llamadas" class="nz-table__num">—</td>
+            <td data-etiqueta="Qué hace">Lo convierte en script</td>
+            <td data-etiqueta="Ejemplo">Tres pasos que ya hizo ayer</td></tr>
+          <tr><th scope="row">Ancho</th>
+            <td data-etiqueta="Llamadas" class="nz-table__num">8+</td>
+            <td data-etiqueta="Qué hace">Delega en subagentes antes de empezar</td>
             <td data-etiqueta="Ejemplo">Frontend y pruebas en paralelo</td></tr>
-          <tr><th scope="row">4 · Orquestación</th>
-            <td data-etiqueta="Herramientas" class="nz-table__num">Proyecto</td>
-            <td data-etiqueta="Patrón">Planificar, implementar, revisar</td>
-            <td data-etiqueta="Ejemplo">Una funcionalidad completa</td></tr>
+          <tr><th scope="row">Largo</th>
+            <td data-etiqueta="Llamadas" class="nz-table__num">Horas</td>
+            <td data-etiqueta="Qué hace">Cron o workstream de fondo</td>
+            <td data-etiqueta="Ejemplo">Digest nocturno, backup, despliegue</td></tr>
         </tbody>
       </table>
     </div>
@@ -194,7 +194,7 @@
     <div class="nz-dash-grid nz-dash-grid--2">
       <article class="nz-article nz-article--bordered">
         <span class="nz-icon-tile nz-icon-tile--outline" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 4 3 11l6 2.5L11.5 21 21 4Z"/></svg></span>
-        <h4 class="nz-h5">Un chat de Telegram</h4>
+        <h4 class="nz-h5">Conduit en el móvil</h4>
         <p>Un bot propio, atado a un usuario autorizado, es el mando principal: se escribe, se dicta o se manda una nota de voz. Responde también en un grupo de confianza, con su propio personaje ahí dentro. Si la orden empieza o acaba con un rayo, contesta en tres líneas: sin rodeos.</p>
       </article>
       <article class="nz-article nz-article--bordered">
@@ -205,7 +205,7 @@
       <article class="nz-article nz-article--bordered">
         <span class="nz-icon-tile nz-icon-tile--outline" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
         <h4 class="nz-h5">Trabajos que sobreviven a la app</h4>
-        <p>Lo largo se lanza como trabajo desacoplado en el servidor: con límite de tiempo, registro en vivo, opción de cancelar, rama aislada y recuento real de consumo. Cierras Telegram y sigue corriendo.</p>
+        <p>Lo largo se lanza como trabajo desacoplado en el servidor: con límite de tiempo, registro en vivo, opción de cancelar, rama aislada y recuento real de consumo. Cierras la app y sigue corriendo.</p>
       </article>
       <article class="nz-article nz-article--bordered">
         <span class="nz-icon-tile nz-icon-tile--outline" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
@@ -274,7 +274,7 @@
       <article class="nz-article nz-article--bordered">
         <p class="nz-lbl">05 · Vigilancia</p>
         <h4 class="nz-h5">Vigías y chequeos</h4>
-        <p>Un vigilante comprueba cada hora que los trabajos programados se disparan; otro mantiene el canal con el panel; un tercero, fuera del propio agente, cuida la memoria del servidor y lo reinicia si se atasca. Todos avisan por Telegram y callan cuando no hay nada que decir.</p>
+        <p>Un vigilante comprueba cada hora que los trabajos programados se disparan; otro mantiene el canal con el panel; un tercero, fuera del propio agente, cuida la memoria del servidor y lo reinicia si se atasca. Todos avisan por push y callan cuando no hay nada que decir.</p>
       </article>
       <article class="nz-article nz-article--bordered">
         <p class="nz-lbl">06 · Copias</p>

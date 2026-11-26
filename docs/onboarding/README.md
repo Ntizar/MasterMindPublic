@@ -5,7 +5,7 @@ Cada doc es autocontenido; leer en orden la primera vez, usar como referencia de
 
 | # | Doc | Qué cubre |
 |---|-----|-----------|
-| 01 | [Quién es Mastermind](01-quien-es-mastermind.md) | Identidad, principios, niveles de ejecución |
+| 01 | [Quién es Mastermind](01-quien-es-mastermind.md) | Identidad, principios y cómo se decide el esfuerzo |
 | 02 | [Arquitectura](02-arquitectura.md) | Repo, instalación local, stack técnico |
 | 03 | [Operación diaria](03-operacion-diaria.md) | Gateway, crons, doctor, git |
 | 04 | [Skills y ChromaDB](04-skills-y-chromadb.md) | Indexación semántica, memoria por especialista |

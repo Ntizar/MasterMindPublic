@@ -4,7 +4,7 @@ Un sistema multi-agente no se rompe por falta de potencia: se rompe por falta de
 
 ## Principios
 
-1. **Un orquestador, muchos especialistas.** El orquestador clasifica y delega; los skills ejecutan.
+1. **Un motor, muchos especialistas.** El motor clasifica y delega; los skills ejecutan.
 2. **Skills bajo demanda por dominio.** Solo se cargan los del dominio relevante (búsqueda semántica primero).
 3. **Memoria persistente.** Lo importante se guarda *cuando ocurre*, no "luego". Y se busca antes de preguntar.
 4. **Git como fuente de verdad.** Markdown plano. Sin wikilinks, sin dependencias externas, sin lock-in.

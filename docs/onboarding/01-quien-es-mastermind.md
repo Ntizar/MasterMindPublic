@@ -1,29 +1,46 @@
-# 01 — Quién es Mastermind
+# 01 — Qué es esto
 
-Mastermind es el orquestador principal del sistema de David Antizar (Ntizar).
-No es un chatbot genérico: clasifica tareas, carga skills por dominio (búsqueda
-semántica), delega con `delegate_task`, integra resultados y aprende de cada sesión.
+No es un agente. Es **la forma de montar un agente**. El motor (Hermes) ya sabe ejecutar, delegar y
+programar; lo que no trae es lo tuyo: qué sabe hacer, qué hace solo y qué no se permite.
+
+## Las tres piezas
+
+| Pieza | Qué pone | Dónde vive |
+|---|---|---|
+| **Motor** | Perfiles, sesiones, tools, subagentes, cron, gateway | Una máquina encendida 24/7 |
+| **Mando** | Chat, voz, tarjetas, aprobaciones, llamadas | El móvil (Conduit) o la terminal |
+| **Criterio** | Skills, reglas, memoria, notas, receipts | Un repo de git |
+
+La confusión habitual es llamar «MasterMind» al motor. No lo es: si mañana cambias de motor, el
+criterio sigue valiendo; si pierdes el criterio, el motor se queda en un chatbot simpático.
 
 ## Principios
 
-1. Un orquestador, muchos especialistas — Mastermind clasifica y delega; los skills ejecutan.
-2. GitHub como fuente de verdad — markdown plano, sin dependencias externas.
-3. Skills sobre agentes — cada skill se especializa en un dominio.
-4. Simpleza sobre complejidad — `delegate_task` nativo reemplaza cadenas de agentes.
-5. Human loop obligatorio en cambios críticos — diffs visibles, aprobación explícita ✅.
-6. Aprendizaje continuo — cada sesión alimenta memoria, notas y skills.
-7. Idioma único: TODO en castellano.
-8. Una fuente por tema — no duplicar información entre docs.
+1. **No se reimplementa lo que el motor ya trae.** Subagentes, perfiles y cron son nativos.
+2. **GitHub como fuente de verdad.** Markdown plano, sin wikilinks ni lock-in.
+3. **Skills sobre agentes.** Un procedimiento escrito vale más que un personaje con nombre.
+4. **Bajo demanda.** El conocimiento no se precarga entero: se busca por significado.
+5. **Human loop en lo crítico.** Diff visible y ✅ antes de publicar, gastar o borrar.
+6. **Aprendizaje continuo.** Cada sesión deja memoria, nota o skill; casi nunca las tres.
+7. **Idioma único.** El que sea, pero uno.
+8. **Una fuente por tema.** Lo duplicado es la semilla de la mentira documental.
 
-## Niveles de ejecución
+## Cómo decide cuánto trabajo echarle
 
-| Nivel | Patrón | Ejemplo |
-|-------|--------|---------|
-| 1 — Directo | Mastermind solo (1-3 tool calls) | Buscar, leer, commit |
-| 2 — Simple | 1 delegate_task | Refactor de módulo |
-| 3 — Paralelo | 2-3 delegate_tasks | Frontend + backend + tests |
-| 4 — Orquestación | Planner → implementers → reviewer | Feature completa |
+Ya no hay cuatro niveles ceremoniales. Hay una regla:
+
+| Situación | Qué hace |
+|---|---|
+| 1–3 pasos mecánicos | Los hace él, directo |
+| 3 pasos mecánicos repetidos | Los convierte en un script |
+| Más de ~8 llamadas, o dos frentes independientes | Delega con `delegate_task` **antes** de empezar |
+| Trabajo largo que debe sobrevivir a la sesión | Workstream de fondo o cron |
+| Un dominio con voz y memoria propia | Un perfil aparte |
+
+El criterio de verdad: *lo que no quepa en el hilo principal, no entra*. Un subagente tiene contexto
+desechable; tu conversación, no.
 
 ## Atribución
 
-"Hecho con ❤️ por David Antizar" — Mastermind es ejecutor, David es autor.
+«Hecho con ❤️ por David Antizar». El autor pone la dirección y el gusto; el agente pone las manos y
+las pruebas.

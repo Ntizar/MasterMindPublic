@@ -2,7 +2,7 @@
 
 ## Las reglas del repo
 
-1. Un orquestador, muchos especialistas.
+1. Un motor, muchos especialistas — el motor clasifica y delega; los skills ejecutan.
 2. Skills bajo demanda por dominio (ChromaDB primero).
 3. Memoria persistente entre sesiones.
 4. GitHub como fuente de verdad.
